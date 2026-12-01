@@ -20,7 +20,7 @@ Public API
     compute_drift_vector  : Compute the full per-CWE drift vector.
     normalize_profile     : Normalize counts by codebase size.
 
-Author : MAGNET INNOVATE LTD
+Author : Mahmoud J. M. Alharazin
 License: MIT
 """
 
