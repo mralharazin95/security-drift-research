@@ -5,7 +5,7 @@
 
 **Companion repository for the paper:**
 
-> Mahmoud J. M. Alharazin. "Security Drift in Iterative AI-Assisted Development: An Empirical Framework for Measuring Vulnerability Accumulation in Vibe-Coded FinTech Applications." *Array* (Elsevier), 2026. Under review.
+> Mahmoud J. M. Alharazin. "Security Drift in Iterative AI-Assisted Development: An Empirical Framework for Measuring Vulnerability Accumulation in Vibe-Coded FinTech Applications." Submitted to *Computers & Security*, 2026. Under review.
 
 ## Overview
 
@@ -108,7 +108,7 @@ where `w_c` is a domain-calibrated CWE weight, and `Δv_c` is the change in weig
 
 ## Citation
 
-The associated manuscript is under review at *Array* and is not published. If you use this framework, dataset, or SDI implementation, cite this public research artifact:
+The associated manuscript is under review at *Computers & Security* and is not published. If you use this framework, dataset, or SDI implementation, cite this public research artifact:
 
 ```bibtex
 @software{alharazin2026securitydrift,
@@ -117,7 +117,7 @@ The associated manuscript is under review at *Array* and is not published. If yo
   year={2026},
   version={1.0.0},
   url={https://github.com/mralharazin95/security-drift-research},
-  note={Research artifact; associated manuscript under review at Array and not published}
+  note={Research artifact; associated manuscript under review at Computers & Security and not published}
 }
 ```
 
