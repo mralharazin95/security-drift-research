@@ -27,7 +27,7 @@ The current public artifact reports:
 
 The density paradox describes cases where absolute weighted findings rise while the per-kLOC rate falls because the codebase grows faster than the finding count. This is why absolute and normalized measures should be reviewed together.
 
-> These are results from the public research artifact. The associated manuscript is under review at *Array* and is not published or peer-reviewed. Do not describe it as an accepted or published paper.
+> These are results from the public research artifact. The associated manuscript is under review at *Computers & Security* and is not published or peer-reviewed. Do not describe it as an accepted or published paper.
 
 ## Practical Questions This Work Supports
 
